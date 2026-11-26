@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+model.joblib
+metrics.json
+predictions.db

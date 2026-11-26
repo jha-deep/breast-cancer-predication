@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="result panel"><p class="eyebrow">MODEL OUTPUT</p><h1>{{ label }}</h1><p>Estimated malignant-class probability: <b>{{ probability }}%</b></p>
+<p class="muted">This is a machine-learning output for a dataset exercise, not a clinical probability or diagnosis. It cannot determine whether a person has cancer.</p><a class="button" href="{{ url_for('predict') }}">Try another example</a></section>
+<div class="warning">Please do not use this result for medical decisions. For any breast concern or screening question, consult a qualified healthcare professional. Clinical assessment may require examination, imaging and/or biopsy.</div>
+{% endblock %}

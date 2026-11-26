@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<div class="heading"><p class="eyebrow">MODEL INPUT</p><h1>Prediction demo</h1><p class="muted">Enter all 30 numeric measurements from the dataset feature set.</p></div>
+<div class="warning">Only use example or properly de-identified educational data. These fields represent measurements derived from fine-needle aspirate images, not symptoms or a self-examination checklist. Do not enter personal medical information.</div>
+<form method="post" class="panel">
+<div class="form-grid">{% for f in features %}<label>{{ f }}<input type="number" step="any" min="0" name="f{{ loop.index0 }}" required placeholder="Enter value"></label>{% endfor %}</div>
+<button class="button" type="submit">Run educational model</button>
+</form>{% endblock %}
