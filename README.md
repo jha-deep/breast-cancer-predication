@@ -13,26 +13,6 @@ Uses scikit-learn's copy of the Wisconsin Diagnostic Breast Cancer dataset: 569 
 ## Stack
 Python, Flask, scikit-learn, pandas, joblib, SQLite, HTML, CSS.
 
-## Run on Windows
-```bash
-py -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-python train_model.py
-python app.py
-```
-Open http://127.0.0.1:5000
-
-## Run on macOS/Linux
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python train_model.py
-python app.py
-```
-
-Training creates `model.joblib` and `metrics.json`. The app creates `predictions.db` automatically.
 
 ## Project structure
 ```text
@@ -51,18 +31,6 @@ breast-cancer-prediction-system/
 └── static/
     └── style.css
 ```
-
-## Push to GitHub
-Create an empty GitHub repository, then:
-```bash
-git init
-git add .
-git commit -m "Build educational breast cancer ML demo"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/breast-cancer-prediction-system.git
-git push -u origin main
-```
-
 ## Important implementation notes
 - The model uses a stratified train/test split and a StandardScaler + LogisticRegression pipeline.
 - `metrics.json` reports held-out accuracy, ROC AUC, confusion matrix, and classification report. Metrics are dataset/test-split specific, not clinical performance claims.
