@@ -1,4 +1,4 @@
-# Breast Cancer Prediction System (Educational ML Demo)
+# Breast Cancer Prediction System 
 
 A Flask application demonstrating binary classification with the Wisconsin Diagnostic Breast Cancer dataset. It includes model training, a 30-feature input form, a prediction output page, and local SQLite history.
 
